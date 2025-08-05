@@ -1,0 +1,15 @@
+
+From: support@paytm-verification.com
+Subject: Urgent: Your Paytm Account is Locked!
+
+Dear User,
+
+We noticed unusual activity in your Paytm wallet. For your security, your account has been temporarily locked.
+
+To unlock your account, please verify your identity using the link below:
+[Verify Now](http://fake-paytm-verify.com)
+
+If you do not verify within 24 hours, your Paytm services will be permanently blocked.
+
+Thank you,
+Paytm Security Team
